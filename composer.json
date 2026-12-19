@@ -5,7 +5,8 @@
     "license": "proprietary",
     "require": {
         "php": "^8.3",
-        "monolog/monolog": "3.5.0"
+        "monolog/monolog": "3.5.0",
+        "phpmailer/phpmailer": "^7.5"
     },
     "require-dev": {
         "phpunit/phpunit": "^10.5",
@@ -28,6 +29,8 @@
         "audit": "composer audit"
     },
     "config": {
-        "sort-packages": true
+        "sort-packages": true,
+        "audit": {
+        }
     }
 }
